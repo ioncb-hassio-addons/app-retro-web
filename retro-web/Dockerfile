@@ -6,7 +6,7 @@ WORKDIR /build
 RUN apk add --no-cache \
     nodejs=24.22.3-r0 \
     npm=11.12.1-r0 \
-    libcrypto3=3.5.9-r1 \
+    libcrypto3=3.5.10-r0 \
     libssl3=3.5.9-r1 \
     openssl=3.5.9-r1
 COPY package.json package-lock.json ./
@@ -23,7 +23,7 @@ COPY package.json package-lock.json ./
 RUN apk add --no-cache \
     nodejs=24.22.3-r0 \
     npm=11.12.1-r0 \
-    libcrypto3=3.5.9-r1 \
+    libcrypto3=3.5.10-r0 \
     libssl3=3.5.9-r1 \
     openssl=3.5.9-r1 \
     tzdata=2026f-r0 \
