@@ -8,7 +8,7 @@ RUN apk add --no-cache \
     npm=11.12.1-r0 \
     libcrypto3=3.5.9-r1 \
     libssl3=3.5.9-r1 \
-    openssl=3.5.9-r1
+    openssl=3.5.10-r0
 COPY package.json package-lock.json ./
 COPY scripts ./scripts
 RUN npm ci --include=dev --omit=optional \
@@ -25,7 +25,7 @@ RUN apk add --no-cache \
     npm=11.12.1-r0 \
     libcrypto3=3.5.9-r1 \
     libssl3=3.5.9-r1 \
-    openssl=3.5.9-r1 \
+    openssl=3.5.10-r0 \
     tzdata=2026f-r0 \
     && npm ci --omit=dev --omit=optional --ignore-scripts
 
