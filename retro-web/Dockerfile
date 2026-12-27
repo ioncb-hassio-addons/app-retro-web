@@ -4,8 +4,8 @@ ARG BUILD_FROM=ghcr.io/hassio-addons/base:22.0.0
 FROM ${BUILD_FROM} AS assets
 WORKDIR /build
 RUN apk add --no-cache \
-    nodejs=24.24.0-r0 \
-    npm=11.12.1-r0 \
+    nodejs=26.15.1-r0 \
+    npm=12.2.3-r0 \
     libcrypto3=3.5.10-r0 \
     libssl3=3.5.10-r0 \
     openssl=3.5.10-r0
@@ -21,8 +21,8 @@ WORKDIR /opt/retro-web
 
 COPY package.json package-lock.json ./
 RUN apk add --no-cache \
-    nodejs=24.24.0-r0 \
-    npm=11.12.1-r0 \
+    nodejs=26.15.1-r0 \
+    npm=12.2.3-r0 \
     libcrypto3=3.5.10-r0 \
     libssl3=3.5.10-r0 \
     openssl=3.5.10-r0 \
